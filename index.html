@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smash Street: hamburguesería de estilo urbano en Barcelona. Smash burgers con doble queso, abierto hasta las 2AM.">
+    <title>Smash Street</title>
+    <link rel="icon" href="img/icono.png" type="image/png">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/media-queries.css">
+</head>
+<body>
+    <div class="marquesina">
+        <p>SMASH BURGERS &#9733; DOBLE QUESO &#9733; ABIERTO HASTA LAS 2AM &#9733; HECHO EN EL BARRIO &#9733;</p>
+        <p aria-hidden="true">SMASH BURGERS &#9733; DOBLE QUESO &#9733; ABIERTO HASTA LAS 2AM &#9733; HECHO EN EL BARRIO &#9733;</p>
+    </div>
+    <header id="header">
+        <div class="wrapper">
+            <div id="logo">
+                <a href="index.html" class="logo">
+                    <img src="img/logo-horizontal.png" alt="Smash Street - Inicio" width="300">
+                </a>
+            </div>
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="menu-principal" aria-label="Principal">
+                <ul class="navegador">
+                    <li><a href="index.html" aria-current="page">INICIO</a></li>
+                    <li class="desplegable">
+                        <button type="button" class="desplegable__boton" aria-haspopup="true">CARTA <span aria-hidden="true">&#9662;</span></button>
+                        <ul class="submenu">
+                            <li><a href="producto.html">Hamburguesas</a></li>
+                            <li><a href="producto.html">Complementos</a></li>
+                            <li><a href="producto.html">Postres</a></li>
+                            <li><a href="index.html#titulo-menu">Menú</a></li>
+                            <li><a href="producto.html" class="submenu__mas">VER MÁS &#8594;</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contacto.html">CONTACTO</a></li>
+                    <li><a href="trabajar.html">TRABAJA CON NOSOTROS</a></li>
+                    <li><a href="producto.html" class="btn-pedir">PEDIR YA</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="wrapper">
+            <section class="hero hero--portada">
+                <div class="hero__texto">
+                    <p class="rotulador">NUEVA EN LA CALLE &#8594;</p>
+                    <h1 class="hero__titulo">SMASH.<br><span class="amarillo">BITE.</span><br>REPEAT.</h1>
+                    <p class="hero__intro">
+                        Carne aplastada a la plancha hasta que cruje, doble queso fundido
+                        y pan brioche tostado. Hamburguesas de barrio, sin postureo.
+                    </p>
+                    <div class="hero__botones">
+                        <a href="producto.html" class="btn btn--rojo">VER LA CARTA</a>
+                        <a href="contacto.html" class="btn btn--borde">DÓNDE ESTAMOS</a>
+                    </div>
+                </div>
+                <a href="producto.html" class="etiqueta-precio" aria-label="Ver producto, desde 8,90€">
+                    <span class="rotulador">DESDE</span>
+                    <strong>8,90€</strong>
+                </a>
+            </section>
+            <section class="destacados" aria-labelledby="titulo-destacados">
+                <div class="seccion">
+                    <div class="seccion__cabecera">
+                        <h2 id="titulo-destacados">LAS MÁS PEDIDAS</h2>
+                        <a href="producto.html" class="enlace-flecha">VER TODA LA CARTA &#8594;</a>
+                    </div>
+                    <div class="rejila-productos">
+                        <article class="tarjeta">
+                            <img src="img/classic-smash.webp" alt="Imagen de la Classic Smash: doble carne con cheddar y pepinillo" width="400" height="300" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>CLASSIC SMASH</h3>
+                                <p>Doble carne smash, cheddar, cebolla, pepinillo y salsa de la casa.</p>
+                                <div class="tarjeta__pie">
+                                    <data class="precio" value="9.90">9,90€</data>
+                                    <a href="producto.html" class="btn btn--negro">PEDIR</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="tarjeta">
+                            <p class="sticker-top">TOP 1</p>
+                            <img src="img/hamburguesa-producto.webp" alt="Imagen de la Bacon Riot con bacon crujiente y cebolla caramelizada" width="400" height="300" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>BACON RIOT</h3>
+                                <p>Bacon ahumado crujiente, cebolla caramelizada y BBQ casera.</p>
+                                <div class="tarjeta__pie">
+                                    <data value="11.50" class="precio">11,50€</data>
+                                    <a href="producto.html" class="btn btn--negro">PEDIR</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="tarjeta">
+                            <img src="img/green-graffitti.webp" alt="Imagen de la Green Graffiti: hamburguesa vegetal con aguacate y rúcula" width="400" height="300" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>GREEN GRAFFITI</h3>
+                                <p>Burger vegetal, aguacate, rúcula y mayo de lima.</p>
+                                <div class="tarjeta__pie">
+                                    <data value="10.50" class="precio">10,50€</data>
+                                    <a href="producto.html" class="btn btn--negro">PEDIR</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="tarjeta">
+                            <img src="img/hot-block.webp" alt="Imagen de la Hot Block: hamburguesa picante con jalapeños y sriracha" width="400" height="300" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>HOT BLOCK</h3>
+                                <p>Jalapeños, pepper jack, sriracha y cebolla crujiente.</p>
+                                <div class="tarjeta__pie">
+                                    <data value="11.90" class="precio">11,90€</data>
+                                    <a href="producto.html" class="btn btn--negro">PEDIR</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="seccion" aria-labelledby="titulo-menu">
+                <div class="seccion__cabecera">
+                    <h2 id="titulo-menu">MENÚ DE LA SEMANA</h2>
+                    <p class="rotulador amarillo">burger + patatas + bebida</p>
+                </div>
+                <div class="cartel">
+                    <table class="tabla-menu">
+                        <caption class="oculto">Menú diario con hamburguesa, patatas y bebida</caption>
+                        <thead class="oculto">
+                            <tr>
+                                <th scope="col">Día</th>
+                                <th scope="col">Hamburguesa</th>
+                                <th scope="col">Ingredientes</th>
+                                <th scope="col">Precio</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">LUN</th>
+                                <td class="tabla-menu__nombre">Classic Smash</td>
+                                <td>Doble carne, cheddar, pepinillo</td>
+                                <td class="precio">11,90€</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">MAR</th>
+                                <td class="tabla-menu__nombre">Bacon Riot</td>
+                                <td>Bacon crujiente, salsa BBQ</td>
+                                <td class="precio">12,90€</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">MIÉ</th>
+                                <td class="tabla-menu__nombre">Green Graffiti</td>
+                                <td>Veggie, aguacate, rúcula</td>
+                                <td class="precio">11,50€</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">JUE</th>
+                                <td class="tabla-menu__nombre">Hot Block</td>
+                                <td>Jalapeños, pepper jack, sriracha</td>
+                                <td class="precio">12,50€</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">VIE</th>
+                                <td class="tabla-menu__nombre">Triple Beat</td>
+                                <td>Triple carne, triple queso</td>
+                                <td class="precio">14,90€</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">SÁB</th>
+                                <td class="tabla-menu__nombre">Crispy Chicken</td>
+                                <td>Pollo rebozado, mayo de miel</td>
+                                <td class="precio">12,50€</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">DOM</th>
+                                <td class="tabla-menu__nombre">Chef's Remix</td>
+                                <td>Sorpresa del día</td>
+                                <td class="precio">13,90€</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="seccion" aria-labelledby="titulo-newsletter">
+                <div class="flyer">
+                    <p class="rotulador">NEWSLETTER</p>
+                    <h2 id="titulo-newsletter">ÚNETE A LA BANDA</h2>
+                    <p>Recibe primero las burgers secretas, los 2x1 de los jueves y los eventos del local. Sin spam, palabra.</p>
+                    <form class="form-newsletter" action="#" method="post">
+                        <div class="campo">
+                            <label for="newsletter-email">Tu email</label>
+                            <input type="email" id="newsletter-email" name="email" placeholder="tu@email.com" autocomplete="email" required>
+                        </div>
+                        <button type="submit" class="btn btn--negro">ME APUNTO</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="wrapper">
+            <div class="pie__bloque">
+                <h3 class="pie__marca">Smash Street</h3>
+                <address>Carrer d'Entença, 182</address>
+                <p>Lun-Dom<time datetime="13:00"> 13:00</time>-<time datetime="02:00">02:00</time></p>
+            </div>
+            <nav class="pie__bloque" aria-label="Pie de página">
+                <a href="index.html">Inicio</a>
+                <a href="producto.html">Carta</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="trabajar.html">Trabaja con nosotros</a>
+            </nav>
+            <div class="pie__bloque">
+                <ul id="rrss">
+                    <li><a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+                    <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+                    <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+            <p class="pie__legal">&copy; 2026 Smash Street · Proyecto ficticio · Práctica final HTML5/CSS3 en Escola Espai</p>
+        </div>
+    </footer>
+    <script src="js/menu.js"></script>
+</body>
+</html>

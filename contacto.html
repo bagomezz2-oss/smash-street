@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con Smash Street: dirección, horario, teléfono y formulario para reservas de grupo y eventos.">
+    <title>Contacto · Smash Street</title>
+    <link rel="icon" href="img/icono.png" type="image/png">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/media-queries.css">
+</head>
+<body>
+    <div class="marquesina">
+        <p>SMASH BURGERS &#9733; DOBLE QUESO &#9733; ABIERTO HASTA LAS 2AM &#9733; HECHO EN EL BARRIO &#9733;</p>
+        <p aria-hidden="true">SMASH BURGERS &#9733; DOBLE QUESO &#9733; ABIERTO HASTA LAS 2AM &#9733; HECHO EN EL BARRIO &#9733;</p>
+    </div>
+    <header id="header">
+        <div class="wrapper">
+            <div id="logo">
+                <a href="index.html" class="logo">
+                    <img src="img/logo-horizontal.png" alt="Smash Street - Inicio" width="300">
+                </a>
+            </div>
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="menu-principal" aria-label="Principal">
+                <ul class="navegador">
+                    <li><a href="index.html">INICIO</a></li>
+                    <li class="desplegable">
+                        <button type="button" class="desplegable__boton" aria-haspopup="true">CARTA <span aria-hidden="true">&#9662;</span></button>
+                        <ul class="submenu">
+                            <li><a href="producto.html">Hamburguesas</a></li>
+                            <li><a href="producto.html">Complementos</a></li>
+                            <li><a href="producto.html">Postres</a></li>
+                            <li><a href="index.html#titulo-menu">Menú</a></li>
+                            <li><a href="producto.html" class="submenu__mas">VER MÁS &#8594;</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contacto.html" aria-current="page">CONTACTO</a></li>
+                    <li><a href="trabajar.html">TRABAJA CON NOSOTROS</a></li>
+                    <li><a href="producto.html" class="btn-pedir">PEDIR YA</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="wrapper">
+            <section class="hero hero--corto">
+                <div class="hero__texto">
+                    <p class="rotulador">ven a vernos &#8594;</p>
+                    <h1 class="hero__titulo">HABLEMOS<br><span class="amarillo">EN LA CALLE</span></h1>
+                    <p class="hero__intro">
+                        ¿Una reserva para un grupo, un evento o simplemente quieres
+                        decirnos algo? Escríbenos o pásate por el local.
+                    </p>
+                </div>
+            </section>
+            <section class="seccion contacto">
+                <div class="contacto__info">
+                    <h2>DÓNDE ESTAMOS</h2>
+                    <div class="dato">
+                        <h3><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Dirección</h3>
+                        <address>Carrer d'Entença, 182</address>
+                    </div>
+                    <div class="dato">
+                        <h3><i class="fa-solid fa-phone" aria-hidden="true"></i> Teléfono</h3>
+                        <p><a href="tel:+34000000000">+34000000000</a></p>
+                    </div>
+                    <div class="dato">
+                        <h3><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</h3>
+                        <p><a href="mailto:hola@smashstreet.com">hola@smashstreet.com</a></p>
+                    </div>
+                    <div class="dato">
+                        <h3><i class="fa-solid fa-clock" aria-hidden="true"></i> Horario</h3>
+                        <table class="horario">
+                            <caption class="oculto">Horario de apertura</caption>
+                            <tr>
+                                <th scope="row">Lunes a jueves</th>
+                                <td><time datetime="13:00">13:00</time>-<time datetime="00:00">00:00</time></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Viernes a domingo</th>
+                                <td><time datetime="13:00">13:00</time>-<time datetime="02:00">02:00</time></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <form class="form-contacto" action="#" method="post">
+                    <h2>ESCRÍBENOS</h2>
+                    <p class="aviso">Los campos con <span class="obligatorio">*</span> son obligatorios.</p>
+                    <div class="campo">
+                        <label for="nombre">Nombre <span class="obligatorio">*</span></label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+                    </div>
+                    <div class="campo">
+                        <label for="email">Email <span class="obligatorio">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="nombre@correo.com" autocomplete="email" required>
+                    </div>
+                    <div class="campo">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="600123456" pattern="[0-9]{9}" title="Escribe 9 números" autocomplete="tel">
+                    </div>
+                    <div class="campo">
+                        <label for="motivo">Motivo <span class="obligatorio">*</span></label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="">Elige una opción</option>
+                            <option value="reserva">Reserva para grupo</option>
+                            <option value="evento">Evento o cumpleaños</option>
+                            <option value="opinion">Opinión o sugerencia</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label for="mensaje">Mensaje <span class="obligatorio">*</span></label>
+                        <textarea id="mensaje" name="mensaje" rows="6" maxlength="800" placeholder="Cuéntanos…" required></textarea>
+                    </div>
+                    <label class="privacidad">
+                        <input type="checkbox" name="privacidad" required>
+                        He leído y acepto la <a href="#">política de privacidad</a> <span class="obligatorio">*</span>
+                    </label>
+                    <button type="submit" class="btn btn--rojo">ENVIAR MENSAJE</button>
+                </form>
+            </section>
+            <section class="seccion mapa" aria-labelledby="titulo-mapa">
+                <h2 id="titulo-mapa" class="oculto">Mapa de cómo llegar</h2>
+                <div class="mapa__marco">
+                    <iframe
+                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5987.05271347851!2d2.1421810755338!3d41.384374196182875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4987f7c171639%3A0xcfa9069e4be322d5!2sEscola%20Espai!5e0!3m2!1ses-419!2ses!4v1778597348750!5m2!1ses-419!2ses" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </section>
+            <section class="seccion" aria-labelledby="titulo-crew">
+                <div class="flyer">
+                    <p class="rotulador">se busca</p>
+                    <h2 id="titulo-crew">¿QUIERES UNIRTE A LA CREW?</h2>
+                    <p>Buscamos gente con ganas para cocina, sala y reparto. Turnos flexibles y comida gratis en tu turno.</p>
+                    <a href="trabajar.html" class="btn btn--negro">VER OFERTAS &#8594;</a>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="wrapper">
+            <div class="pie__bloque">
+                <h3 class="pie__marca">Smash Street</h3>
+                <address>Carrer d'Entença, 182</address>
+                <p>Lun-Dom <time datetime="13:00">13:00</time>-<time datetime="02:00">02:00</time></p>
+            </div>
+            <nav class="pie__bloque" aria-label="Pie de página">
+                <a href="index.html">Inicio</a>
+                <a href="producto.html">Carta</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="trabajar.html">Trabaja con nosotros</a>
+            </nav>
+            <div class="pie__bloque">
+                <ul id="rrss">
+                    <li><a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+                    <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+                    <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+            <p class="pie__legal">&copy; 2026 Smash Street · Proyecto ficticio · Práctica final HTML5/CSS3 en Escola Espai</p>
+        </div>
+    </footer>
+    <script src="js/menu.js"></script>
+</body>
+</html>

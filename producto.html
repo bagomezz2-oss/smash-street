@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bacon Riot de Smash Street: doble carne smash, bacon crujiente, cheddar y cebolla caramelizada. Elige tamaño y extras.">
+    <title>Producto · Smash Street</title>
+    <link rel="icon" href="img/icono.png" type="image/png">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/media-queries.css">
+</head>
+<body>
+    <div class="marquesina">
+        <p>SMASH BURGERS &#9733; DOBLE QUESO &#9733; ABIERTO HASTA LAS 2AM &#9733; HECHO EN EL BARRIO &#9733;</p>
+        <p aria-hidden="true">SMASH BURGERS &#9733; DOBLE QUESO &#9733; ABIERTO HASTA LAS 2AM &#9733; HECHO EN EL BARRIO &#9733;</p>
+    </div>
+    <header id="header">
+        <div class="wrapper">
+            <div id="logo">
+                <a href="index.html" class="logo">
+                    <img src="img/logo-horizontal.png" alt="Smash Street - Inicio" width="300">
+                </a>
+            </div>
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="menu-principal" aria-label="Principal">
+                <ul class="navegador">
+                    <li><a href="index.html">INICIO</a></li>
+                    <li class="desplegable">
+                        <button type="button" class="desplegable__boton desplegable__boton--actual" aria-haspopup="true">CARTA <span aria-hidden="true">&#9662;</span></button>
+                        <ul class="submenu">
+                            <li><a href="producto.html">Hamburguesas</a></li>
+                            <li><a href="producto.html">Complementos</a></li>
+                            <li><a href="producto.html">Postres</a></li>
+                            <li><a href="index.html#titulo-menu">Menú</a></li>
+                            <li><a href="producto.html" class="submenu__mas">VER MÁS &#8594;</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contacto.html">CONTACTO</a></li>
+                    <li><a href="trabajar.html">TRABAJA CON NOSOTROS</a></li>
+                    <li><a href="producto.html" class="btn-pedir">PEDIR YA</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="wrapper">
+            <section class="producto">
+                <figure class="producto__imagen">
+                    <p class="sticker-top">TOP 1</p>
+                    <img src="img/hamburguesa-producto.webp" alt="Imagen de la Bacon Riot: doble carne, bacon crujiente y cebolla caramelizada" width="400" height="300">
+                </figure>
+                <div class="producto__info">
+                    <p class="rotulador">la favorita del barrio</p>
+                    <h1 class="producto__titulo">BACON RIOT</h1>
+                    <div class="producto__precio-valoracion">
+                        <data class="etiqueta-amarilla" value="11.50">11,50€</data>
+                        <p class="estrellas">
+                            <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                            <span class="oculto">Valoración: 4 de 5 estrellas</span>
+                        </p>
+                    </div>
+                    <div class="ingredientes">
+                        <h2>LO QUE LLEVA</h2>
+                        <ul>
+                            <li>2 carnes de vacuno smash</li>
+                            <li>Bacon ahumado crujiente</li>
+                            <li>Doble cheddar fundido</li>
+                            <li>Cebolla caramelizada</li>
+                            <li>Salsa BBQ casera</li>
+                            <li>Pan brioche tostado</li>
+                        </ul>
+                        <p><strong>Alérgenos:</strong> gluten, lácteos, huevo, mostaza.</p>
+                    </div>
+                    <form class="form-pedido" action="#" method="post">
+                        <fieldset class="opciones">
+                            <legend>TAMAÑO</legend>
+                            <input type="radio" id="simple" name="tamano" value="simple">
+                            <label for="simple">SIMPLE · 9,50€</label>
+
+                            <input type="radio" id="doble" name="tamano" value="doble" checked>
+                            <label for="doble">DOBLE · 11,50€</label>
+
+                            <input type="radio" id="triple" name="tamano" value="triple">
+                            <label for="triple">TRIPLE · 13,90€</label>
+                        </fieldset>
+                        <fieldset class="extras">
+                            <legend>EXTRAS</legend>
+                            <label><input type="checkbox" name="extras" value="bacon"> Extra de bacon (+1,50€)</label>
+                            <label><input type="checkbox" name="extras" value="huevo"> Huevo frito (+1,00€)</label>
+                            <label><input type="checkbox" name="extras" value="jalapenos"> Jalapeños (+0,80€)</label>
+                            <label><input type="checkbox" name="extras" value="sin-cebolla"> Sin cebolla</label>
+                        </fieldset>
+                        <div class="pedido">
+                            <label for="cantidad" class="oculto">Cantidad</label>
+                            <input type="number" id="cantidad" name="cantidad" value="1" min="1" max="9">
+                            <button type="submit" class="btn btn--rojo">PEDIR</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+            <section class="destacados" aria-labelledby="titulo-completalo">
+                <div class="seccion">
+                    <div class="seccion__cabecera">
+                        <h2 id="titulo-completalo">COMPLÉTALO</h2>
+                        <p class="rotulador">que no se quede sola</p>
+                    </div>
+                    <div class="rejila-extras">
+                        <article class="tarjeta-mini">
+                            <img src="img/patatas.webp" alt="Imagen de patatas fritas con queso y bacon" width="110" height="110" loading="lazy">
+                            <div>
+                                <h3>PATATAS STREET</h3>
+                                <p>Con queso y bacon</p>
+                                <data class="precio" value="4.50">4,50€</data>
+                            </div>
+                            <a href="#" class="btn-mas" aria-label="Añadir Patatas Street">+</a>
+                        </article>
+                        <article class="tarjeta-mini">
+                            <img src="img/bebida.webp" alt="Imagen de un refresco" width="110" height="110" loading="lazy">
+                            <div>
+                                <h3>BEBIDA</h3>
+                                <p>Refresco, agua o cerveza</p>
+                                <data class="precio" value="2.50">2,50€</data>
+                            </div>
+                            <a href="#" class="btn-mas" aria-label="Añadir bebida">+</a>
+                        </article>
+                        <article class="tarjeta-mini">
+                            <img src="img/postre.webp" alt="Imagen de una cookie con helado" width="110" height="110" loading="lazy">
+                            <div>
+                                <h3>POSTRE</h3>
+                                <p>Cookie con helado</p>
+                                <data class="precio" value="4.00">4,00€</data>
+                            </div>
+                            <a href="#" class="btn-mas" aria-label="Añadir postre">+</a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="seccion" aria-labelledby="titulo-opiniones">
+                <div>
+                    <div class="seccion__cabecera">
+                        <h2 id="titulo-opiniones">LO QUE DICE LA CALLE</h2>
+                        <a href="#" class="btn btn--borde">DEJA TU OPINIÓN</a>
+                    </div>
+                    <div class="opiniones">
+                        <figure class="postit">
+                            <p class="estrellas"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="oculto">5 de 5 estrellas</span></p>
+                            <blockquote>"Comida deliciosa"</blockquote>
+                            <figcaption>— Luis G.</figcaption>
+                        </figure>
+                        <figure class="postit">
+                            <p class="estrellas"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span><span class="oculto">4 de 5 estrellas</span></p>
+                            <blockquote>"Excelente atención y buenas hamburguesas"</blockquote>
+                            <figcaption>— Andrea S.</figcaption>
+                        </figure>
+                        <figure class="postit">
+                            <p class="estrellas"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="oculto">5 de 5 estrellas</span></p>
+                            <blockquote>"Todo perfecto"</blockquote>
+                            <figcaption>— Gina F.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="wrapper">
+            <div class="pie__bloque">
+                <h3 class="pie__marca">Smash Street</h3>
+                <address>Carrer d'Entença, 182</address>
+                <p>Lun-Dom<time datetime="13:00"> 13:00</time>-<time datetime="02:00">02:00</time></p>
+            </div>
+            <nav class="pie__bloque" aria-label="Pie de página">
+                <a href="index.html">Inicio</a>
+                <a href="producto.html">Carta</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="trabajar.html">Trabaja con nosotros</a>
+            </nav>
+            <div class="pie__bloque">
+                <ul id="rrss">
+                    <li><a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+                    <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+                    <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+            <p class="pie__legal">&copy; 2026 Smash Street · Proyecto ficticio · Práctica final HTML5/CSS3 en Escola Espai</p>
+        </div>
+    </footer>
+    <script src="js/menu.js"></script>
+</body>
+</html>

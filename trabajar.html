@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trabaja en Smash Street: buscamos gente para cocina, sala y reparto. Envía tu candidatura.">
+    <title>Trabajar · Smash Street</title>
+    <link rel="icon" href="img/icono.png" type="image/png">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/media-queries.css">
+</head>
+<body>
+    <div class="marquesina">
+        <p>SMASH BURGERS &#9733; DOBLE QUESO &#9733; ABIERTO HASTA LAS 2AM &#9733; HECHO EN EL BARRIO &#9733;</p>
+        <p aria-hidden="true">SMASH BURGERS &#9733; DOBLE QUESO &#9733; ABIERTO HASTA LAS 2AM &#9733; HECHO EN EL BARRIO &#9733;</p>
+    </div>
+    <header id="header">
+        <div class="wrapper">
+            <div id="logo">
+                <a href="index.html" class="logo">
+                    <img src="img/logo-horizontal.png" alt="Smash Street - Inicio" width="300">
+                </a>
+            </div>
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="menu-principal" aria-label="Principal">
+                <ul class="navegador">
+                    <li><a href="index.html">INICIO</a></li>
+                    <li class="desplegable">
+                        <button type="button" class="desplegable__boton" aria-haspopup="true">CARTA <span aria-hidden="true">&#9662;</span></button>
+                        <ul class="submenu">
+                            <li><a href="producto.html">Hamburguesas</a></li>
+                            <li><a href="producto.html">Complementos</a></li>
+                            <li><a href="producto.html">Postres</a></li>
+                            <li><a href="index.html#titulo-menu">Menú</a></li>
+                            <li><a href="producto.html" class="submenu__mas">VER MÁS &#8594;</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contacto.html">CONTACTO</a></li>
+                    <li><a href="trabajar.html" aria-current="page">TRABAJA CON NOSOTROS</a></li>
+                    <li><a href="producto.html" class="btn-pedir">PEDIR YA</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="wrapper">
+            <section class="hero">
+                <div class="hero__texto">
+                    <p class="rotulador">SE BUSCA &#8594;</p>
+                    <h1 class="hero__titulo">ÚNETE A<br><span class="amarillo">LA CREW</span></h1>
+                    <p class="hero__intro">
+                        Buscamos gente con ganas para cocina, sala y reparto. Si te gusta
+                        el ritmo, la buena música y las burgers bien hechas, este es tu sitio.
+                    </p>
+                    <div class="hero__botones">
+                        <a href="#formulario" class="btn btn--rojo">MANDA TU CANDIDATURA &#8595;</a>
+                    </div>
+                </div>
+                <ul class="ventajas">
+                    <li class="ventaja ventaja--amarilla">TURNOS FLEXIBLES</li>
+                    <li class="ventaja ventaja--rosa">COMIDA GRATIS EN TU TURNO</li>
+                    <li class="ventaja ventaja--cian">FORMACIÓN DESDE EL DÍA 1</li>
+                    <li class="ventaja ventaja--crema">BUEN ROLLO</li>
+                </ul>
+            </section>
+            <section class="seccion" id="formulario" aria-labelledby="titulo-candidatura">
+                <div class="seccion__cabecera">
+                    <h2 id="titulo-candidatura">TU CANDIDATURA</h2>
+                    <p class="rotulador amarillo">5 minutos, palabra</p>
+                </div>
+                <form class="form-trabajo" action="#" method="post" enctype="multipart/form-data">
+                    <p class="aviso">Los campos con <span class="obligatorio">*</span> son obligatorios.</p>
+                    <fieldset>
+                        <legend>01 · DATOS PERSONALES</legend>
+                        <div class="campo">
+                            <label for="nombre">Nombre <span class="obligatorio">*</span></label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="given-name" required>
+                        </div>
+                        <div class="campo">
+                            <label for="apellidos">Apellidos <span class="obligatorio">*</span></label>
+                            <input type="text" id="apellidos" name="apellidos" placeholder="Tus apellidos" autocomplete="family-name" required>
+                        </div>
+                        <div class="campo">
+                            <label for="email">Email <span class="obligatorio">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="nombre@correo.com" autocomplete="email" required>
+                        </div>
+                        <div class="campo">
+                            <label for="telefono">Teléfono <span class="obligatorio">*</span></label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="600123456" pattern="[0-9]{9}" title="Escribe 9 números" autocomplete="tel" required>
+                        </div>
+                        <div class="campo">
+                            <label for="nacimiento">Fecha de nacimiento <span class="obligatorio">*</span></label>
+                            <input type="date" id="nacimiento" name="nacimiento" required>
+                        </div>
+                        <div class="campo">
+                            <label for="ciudad">Ciudad</label>
+                            <input type="text" id="ciudad" name="ciudad" list="lista-ciudades" placeholder="Empieza a escribir…">
+                            <datalist id="lista-ciudades">
+                                <option value="Barcelona"></option>
+                                <option value="Madrid"></option>
+                                <option value="Valencia"></option>
+                                <option value="Sevilla"></option>
+                            </datalist>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>02 · EL PUESTO</legend>
+                        <div class="campo">
+                            <label for="puesto">¿Dónde te ves? <span class="obligatorio">*</span></label>
+                            <select id="puesto" name="puesto" required>
+                                <option value="">Elige un puesto</option>
+                                <option value="cocina">Cocina · plancha y montaje</option>
+                                <option value="sala">Sala · barra y atención</option>
+                                <option value="reparto">Reparto · moto o bici</option>
+                                <option value="encargado">Encargado/a de turno</option>
+                            </select>
+                        </div>
+                        <fieldset class="grupo-pastillas">
+                            <legend>Jornada <span class="obligatorio">*</span></legend>
+                            <input type="radio" id="completa" name="jornada" value="completa" required>
+                            <label for="completa">COMPLETA</label>
+                            <input type="radio" id="media" name="jornada" value="media">
+                            <label for="media">MEDIA JORNADA</label>
+                            <input type="radio" id="findes" name="jornada" value="findes">
+                            <label for="findes">SOLO FINDES</label>
+                        </fieldset>
+                    </fieldset>
+                    <fieldset>
+                        <legend>03 · DISPONIBILIDAD</legend>
+                        <fieldset class="grupo-pastillas">
+                            <legend>¿Qué días puedes?</legend>
+                            <input type="checkbox" id="lun" name="dias" value="lunes">
+                            <label for="lun">LUN</label>
+                            <input type="checkbox" id="mar" name="dias" value="martes">
+                            <label for="mar">MAR</label>
+                            <input type="checkbox" id="mie" name="dias" value="miercoles">
+                            <label for="mie">MIÉ</label>
+                            <input type="checkbox" id="jue" name="dias" value="jueves">
+                            <label for="jue">JUE</label>
+                            <input type="checkbox" id="vie" name="dias" value="viernes">
+                            <label for="vie">VIE</label>
+                            <input type="checkbox" id="sab" name="dias" value="sabado">
+                            <label for="sab">SÁB</label>
+                            <input type="checkbox" id="dom" name="dias" value="domingo">
+                            <label for="dom">DOM</label>
+                        </fieldset>
+                        <div class="campo">
+                            <label for="desde">Desde las</label>
+                            <input type="time" id="desde" name="desde">
+                        </div>
+                        <div class="campo">
+                            <label for="hasta">Hasta las</label>
+                            <input type="time" id="hasta" name="hasta">
+                        </div>
+                        <div class="campo">
+                            <label for="inicio">Puedo empezar el</label>
+                            <input type="date" id="inicio" name="inicio">
+                        </div>
+                        <div class="campo campo--ancho">
+                            <label for="horas">Horas a la semana (de 10 a 40)</label>
+                            <input type="range" id="horas" name="horas" min="10" max="40" step="5" value="20">
+                            <p class="marcas"><span>10 h</span><span>40 h</span></p>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>04 · EXPERIENCIA</legend>
+                        <div class="campo">
+                            <label for="anios">Años de experiencia en hostelería</label>
+                            <input type="number" id="anios" name="anios" min="0" max="40" placeholder="0">
+                        </div>
+                        <div class="campo">
+                            <label for="enlace">LinkedIn o Instagram</label>
+                            <input type="url" id="enlace" name="enlace" placeholder="https://">
+                        </div>
+                        <div class="campo campo--ancho">
+                            <label for="sobre-ti">Cuéntanos algo de ti <span class="obligatorio">*</span></label>
+                            <textarea id="sobre-ti" name="sobre-ti" rows="5" maxlength="500" placeholder="¿Por qué quieres currar en Smash Street? ¿Cuál es tu burger favorita?" required></textarea>
+                            <p class="ayuda">Máximo 500 caracteres</p>
+                        </div>
+                        <div class="campo">
+                            <label for="cv">Tu CV en PDF <span class="obligatorio">*</span></label>
+                            <input type="file" id="cv" name="cv" accept=".pdf" required>
+                        </div>
+                        <div class="campo">
+                            <label for="delantal">Elige el color de tu delantal</label>
+                            <input type="color" id="delantal" name="delantal" value="#cc2a1f">
+                        </div>
+                    </fieldset>
+                    <label class="privacidad">
+                        <input type="checkbox" name="privacidad" required>
+                        He leído y acepto la <a href="#">política de privacidad</a> <span class="obligatorio">*</span>
+                    </label>
+                    <div class="botones-envio">
+                        <button type="submit" class="btn btn--rojo">ENVIAR CANDIDATURA</button>
+                        <button type="reset" class="btn btn--borde-negro">BORRAR TODO</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="wrapper">
+            <div class="pie__bloque">
+                <h3 class="pie__marca">Smash Street</h3>
+                <address>Carrer d'Entença, 182</address>
+                <p>Lun-Dom<time datetime="13:00"> 13:00</time>-<time datetime="02:00">02:00</time></p>
+            </div>
+            <nav class="pie__bloque" aria-label="Pie de página">
+                <a href="index.html">Inicio</a>
+                <a href="producto.html">Carta</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="trabajar.html">Trabaja con nosotros</a>
+            </nav>
+            <div class="pie__bloque">
+                <ul id="rrss">
+                    <li><a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+                    <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+                    <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+            <p class="pie__legal">&copy; 2026 Smash Street · Proyecto ficticio · Práctica final HTML5/CSS3 en Escola Espai</p>
+        </div>
+    </footer>
+    <script src="js/menu.js"></script>
+</body>
+</html>
