@@ -56,6 +56,6 @@ No hace falta instalar nada: descarga el repositorio y abre `index.html` en el n
 
 ## 👤 Autor
 
-**Brayan A. Gomez Zapata** · [LinkedIn](https://www.linkedin.com/in/brayan-gomez-zapata-142099133) · [GitHub](https://github.com/bagomezz2-oss)
+**Brayan A. Gomez Zapata** · [LinkedIn](https://www.linkedin.com/in/brayan-gomez-zapata) · [GitHub](https://github.com/bagomezz2-oss)
 
 > Proyecto formativo. Smash Street es un negocio ficticio: los productos, precios y opiniones son de ejemplo.
